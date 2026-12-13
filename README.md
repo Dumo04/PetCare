@@ -6,13 +6,13 @@ La rama conserva cinco archivos que se abren sin instalaciones ni conexión. `in
 
 La baja fidelidad permite recorrer acceso y registro, catálogo por proveedor y especie, fichas con varios servicios, uno o ninguno, solicitud y errores, consulta de estados, publicación y agenda con confirmación o rechazo con motivo. Sus cambios permanecen en memoria; recargar o reiniciar la baja devuelve los ejemplos sin modificar el almacenamiento de la alta. Se conservan también los ocho wireframes de referencia, UI Kit, User Flow, User Map, Customer Journey y continuidad de A1.
 
-Se verificaron técnicamente 17 comportamientos de la baja y 13 combinaciones de pantalla y ancho a 390/768 px, sin desbordamiento horizontal. Las comprobaciones previas de la alta incluyen filtros, disponibilidad simulada, envío pendiente, respuesta, publicación y registro, además de la matriz de 25 combinaciones documentada el 2 de noviembre. Estas revisiones técnicas no son sesiones con participantes ni acreditan rendimiento productivo.
+Se verificaron técnicamente 17 comportamientos de la baja y 13 combinaciones de pantalla y ancho a 390/768 px, sin desbordamiento horizontal. Las comprobaciones previas de la alta incluyen filtros, disponibilidad de ejemplo, envío pendiente, respuesta, publicación y registro, además de la matriz de 25 combinaciones documentada el 2 de noviembre. Estas revisiones técnicas no son sesiones con participantes ni acreditan rendimiento productivo.
 
-Es una simulación con datos ficticios. No autentica usuarios, no hace reservas reales y no demuestra servidor, base compartida ni concurrencia. Las pruebas con propietarios y proveedores siguen pendientes; el protocolo U01–U05 permanece preparado.
+Es una maqueta con datos de ejemplo. No autentica usuarios, no hace reservas reales y no demuestra servidor, base compartida ni concurrencia. Las pruebas con propietarios y proveedores siguen pendientes; el protocolo U01–U05 permanece preparado.
 
 [Figma propio de A2](https://www.figma.com/design/7oScJKh6uqYcWWgXPkBcJS) conserva el UI Kit y el diseño visual editable. Se revisaron técnicamente los recorridos de escritorio de ambos roles y su correspondencia con los prototipos HTML. Las variantes representan escenarios de ejemplo sin persistencia global. M03 es una referencia del catálogo móvil; las rutas de demostración continúan en escritorio. Las pruebas con participantes siguen pendientes.
 
-La continuidad de A1 conserva el catálogo agrupado por proveedor, lista de servicios por ficha, filtro por especie y agenda del proveedor simulado. Los datos ficticios anteriores de la alta se conservan; usa Restablecer datos de ejemplo para recuperar los escenarios iniciales. El soporte reúne evidencia de A1, siete fases del ciclo de vida, diez grupos de interesados, User Map de interacción y mapa de pantallas.
+La continuidad de A1 conserva el catálogo agrupado por proveedor, lista de servicios por ficha, filtro por especie y agenda de un proveedor de ejemplo. Los datos de ejemplo anteriores de la alta se conservan; usa Restablecer datos de ejemplo para recuperar los escenarios iniciales. El soporte reúne evidencia de A1, siete fases del ciclo de vida, diez grupos de interesados, User Map de interacción y mapa de pantallas.
 
 La documentación siguiente conserva el alcance previsto para el producto; no implica que el backend o el MVP funcional estén terminados.
 
@@ -135,7 +135,7 @@ La validación del componente se realizará mediante los siguientes criterios de
 | RNF-07: compatibilidad | Probar en las dos versiones más recientes, al momento de la evaluación, de los navegadores principales acordados. |
 | RNF-08: documentación y versionado | Mantener README, cambios y evidencias asociados a la historia trabajada. |
 
-RNF-02 se resuelve principalmente en backend; RNF-04 requiere evaluar el servicio completo y RNF-05 exige tratar los datos personales conforme a la especificación de requisitos. Para el repositorio y las pruebas públicas se usarán datos ficticios, sin publicar respuestas individuales de encuestas.
+RNF-02 se resuelve principalmente en backend; RNF-04 requiere evaluar el servicio completo y RNF-05 exige tratar los datos personales conforme a la especificación de requisitos. Para el repositorio y las pruebas públicas se usarán datos de ejemplo, sin publicar respuestas individuales de encuestas.
 
 Pautas de interfaz: asociar etiquetas a los campos, permitir navegación por teclado, mantener el foco visible y acompañar los colores de estado con texto.
 
