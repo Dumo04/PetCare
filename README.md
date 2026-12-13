@@ -4,6 +4,12 @@ Plataforma web para encontrar servicios de cuidado de mascotas, comparar la info
 
 ## Sitio web de la Actividad 3
 
+[Abrir PetCare](https://dumo04.github.io/PetCare/) · [Participar en la prueba guiada](https://dumo04.github.io/PetCare/prueba/)
+
+La prueba guiada propone dos tareas por perfil sobre los componentes del sitio. Cada tarea utiliza datos ficticios independientes. El cronómetro mide desde Empezar hasta el primer evento que cumple la tarea o hasta la salida si no se cumple. La apertura de la consulta no demuestra por sí sola que se haya entendido el estado. Se revisa también la explicación del participante.
+
+El resumen contiene un código aleatorio, perfil, dispositivo, tiempos, vistas visitadas y respuestas. Se conserva temporalmente en la pestaña. Cada persona decide si lo comparte con el equipo por el canal de la invitación. Usa exclusivamente datos de ejemplo. Para el análisis de la primera solicitud se separan los reinicios, las repeticiones y la ayuda declarada. El informe de cobertura de Vitest mide el código del MVP en `src`. El instrumento externo en `prueba` se valida en navegador.
+
 El MVP se ejecuta con React y Vite. Para reproducirlo con Node 24 y npm, ejecuta `npm ci` y `npm run dev` y abre la dirección indicada por Vite. Usa `npm run coverage` para ejecutar Vitest y consultar `coverage/index.html`. El umbral global es del 85 % para líneas, funciones, ramas y sentencias. Genera los archivos de distribución con `npm run build` y revísalos con `npm run preview`.
 
 ### Recorrido de la reserva

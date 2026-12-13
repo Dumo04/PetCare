@@ -563,22 +563,26 @@ function load() {
   }
 }
 
-export default function App() {
-  const [{ data, warning }, setStore] = useState(load);
-  const [user, setUser] = useState(null);
-  const [view, setView] = useState("access");
+export default function App({ exercise }) {
+  const [{ data, warning }, setStore] = useState(exercise || load);
+  const [user, setUser] = useState(exercise?.profile || null);
+  const [view, setView] = useState(exercise?.view || "access");
   const [filter, setFilter] = useState("");
   const [person, setPerson] = useState(null);
   const [service, setService] = useState(null);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   useEffect(() => {
+    if (exercise) return;
     function sync(event) {
       if (event.key === key) setStore(load());
     }
     window.addEventListener("storage", sync);
     return () => window.removeEventListener("storage", sync);
-  }, []);
+  }, [exercise]);
+  useEffect(() => {
+    exercise?.observe(view, data, user);
+  }, [exercise, view, data, user]);
   useEffect(() => {
     document.querySelector("main").focus({ preventScroll: true });
     document.documentElement.scrollTop = 0;
@@ -590,8 +594,8 @@ export default function App() {
   }
   function save(transform) {
     try {
-      const updated = transform(readData());
-      localStorage.setItem(key, JSON.stringify(updated));
+      const updated = transform(exercise ? data : readData());
+      if (!exercise) localStorage.setItem(key, JSON.stringify(updated));
       setStore({ data: updated });
       return true;
     } catch (err) {
@@ -743,8 +747,9 @@ export default function App() {
         )}
       </main>
       <footer>
-        Demostración académica · Usa datos de ejemplo. Los perfiles y las citas
-        se guardan en este navegador.
+        {exercise
+          ? "Prueba con datos ficticios · Los cambios se descartan al terminar la tarea."
+          : "Demostración académica · Usa datos de ejemplo. Los perfiles y las citas se guardan en este navegador."}
       </footer>
     </>
   );

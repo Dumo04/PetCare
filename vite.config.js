@@ -2,6 +2,7 @@ import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   base: "./",
+  build: { rollupOptions: { input: ["index.html", "prueba/index.html"] } },
   test: {
     environment: "jsdom",
     coverage: {
