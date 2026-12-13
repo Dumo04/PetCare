@@ -351,12 +351,20 @@ function Booking({ data, service, person, onBook, back, error }) {
 }
 
 function Publish({ onPublish, error }) {
+  const [preview, setPreview] = useState({
+    species: "Perros",
+    start: "08:00",
+    end: "17:00",
+  });
   return (
     <>
       <h1>Publicar servicio</h1>
       <p>Los turnos duran 45 minutos y se ofrecen de lunes a viernes.</p>
       <form
         className="panel publish"
+        onChange={(event) =>
+          setPreview(Object.fromEntries(new FormData(event.currentTarget)))
+        }
         onSubmit={(e) => {
           const fields = formValues(e);
           onPublish({ ...fields, price: Number(fields.price) });
@@ -411,6 +419,19 @@ function Publish({ onPublish, error }) {
             Hasta
             <input type="time" name="end" required defaultValue="17:00" />
           </label>
+        </div>
+        <div className="preview">
+          <small>Vista previa del servicio</small>
+          <h2>{preview.name || "Nombre por definir"}</h2>
+          <p>{preview.description}</p>
+          <p>
+            {preview.species} · {preview.start} – {preview.end}
+          </p>
+          <strong>
+            {Number(preview.price) > 0
+              ? money(Number(preview.price))
+              : "Precio por definir"}
+          </strong>
         </div>
         <ErrorMessage error={error} />
         <button className="primary">

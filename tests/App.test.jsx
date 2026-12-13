@@ -86,7 +86,9 @@ it("P05 conserva la mascota al corregir el día y elegir hora", () => {
 it("P02 publica una oferta que se puede reservar en P03–P05", () => {
   manage("elena");
   click("Publicar mi servicio");
+  see("Precio por definir");
   type("Nombre del servicio", "Visita felina");
+  see("Visita felina");
   type("Descripción", "Atención para gatos");
   type("Precio por turno (COP)", "21000");
   type("Especie", "Gatos");
